@@ -1,0 +1,307 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #3b2a18;
+    padding: 20px;
+    background-size: cover;
+    position: relative;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: url('/images/logofull.png') no-repeat center center fixed;
+    background-size: cover;
+    opacity: 0.50; 
+    z-index: -1;
+}
+
+p {
+    margin-top: 20px;
+    text-align: center;
+}
+
+
+header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.header-img img {
+    height: auto;
+    max-height:130px;
+    width: auto;
+}
+
+h1{
+    text-align: center;
+    color:#3b2a18;
+}
+
+h2{
+    text-align:justify;
+    color:#3b2a18;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-radius: 8px;
+    overflow: hidden;
+    margin-top: 10px;
+}
+
+th, td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: #2e837b;
+    color: white;
+}
+
+tr:hover {
+    background-color: #f0e5d8;
+}
+
+
+a {
+    text-decoration: none;
+    text-align: right;
+    color: #555;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.register-here a {
+    text-decoration: none;
+    font-weight: bold;
+    color: #000000;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+form {
+    width: 100%;
+    max-width: 700px;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    margin: 20px auto;
+    text-align:left;
+
+}
+
+.action form {
+    box-shadow: none;
+    background: transparent;
+    width: 100%;
+    max-width: 700px;
+
+}
+
+.login-form form {
+    width: 100%;
+    max-width: 500px;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    margin: 20px auto;
+    text-align:right;
+}
+
+
+input,select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    border: 1px solid #d9cbbf;
+    cursor: pointer;
+    border-radius: 30px;
+    font-size: 14px;
+}
+
+button {
+    width: 100%;
+    background-color: #2e837b;
+    padding: 12px;
+    margin: 10px 0;
+    border: none;
+    cursor: pointer;
+    border-radius: 30px;
+    font-size: 16px;
+    color: rgb(255, 255, 255);
+}
+
+label {
+    flex: 1;
+    text-align: center;
+    padding: 12px;
+    border-radius: 30px;
+    color: #555;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.subjects label {
+    display:flex;
+    gap: 10px 20px;
+    flex-wrap: wrap;
+    font-weight: 400;
+
+}
+
+.gender label {
+    flex: 1;
+    text-align: center;
+    padding: 12px;
+    border-radius: 30px;
+    border: 1px solid #d9cbbf;
+    color: #555;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+button:hover {
+    background-color: #3cc2a5;
+}
+
+.dashboard-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+
+.card {
+    background: white;
+    padding: 20px;
+    width: 250px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card a {
+    color: #2e837b;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.card a:hover {
+    text-decoration: underline;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #2e837b;
+    padding: 10px 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.navbar-menu {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.navbar a {
+    color: white;
+    margin: 0 10px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.navbar a:hover {
+    text-decoration: underline;
+}
+
+
+.logo-center img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    max-height: 250px;
+}
+
+.gender{
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+    margin: 10px 0;
+}
+
+.gender input[type="radio"] {
+    display: none;
+}
+
+.gender input[type="radio"]:checked + label {
+    background-color: #2e837b;
+    color: white;
+}
+
+.tutor-img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.main-footer {
+    width: 100%;
+    background-color: #2e837b;
+    color: #ffffff;
+    padding: 30px 40px;
+    box-sizing: border-box;
+    margin-top: 50px;
+    opacity: 0.85; 
+}
+
+.main-footer h3 {
+    margin-bottom: 10px;
+    color: #ffffff;
+    font-size: 18px;
+    text-align: right;
+}
+
+.main-footer p {
+    margin: 4px 0;
+    font-size: 14px;
+    color: #ffffff;
+    text-align: right;
+}

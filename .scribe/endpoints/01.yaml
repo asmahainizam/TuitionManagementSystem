@@ -1,0 +1,59 @@
+name: Demo
+description: ''
+endpoints:
+  -
+    httpMethods:
+      - GET
+    uri: api/demo-sessions
+    metadata:
+      groupName: Demo
+      groupDescription: ''
+      subgroup: ''
+      subgroupDescription: ''
+      title: 'Get a list of sample sessions.'
+      description: |-
+        Returns a list of demo tuition sessions with subject, tutor, day, and time.
+        This endpoint is public and doesn't require authentication.
+      authenticated: false
+      custom: []
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    cleanUrlParameters: []
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters: []
+    cleanBodyParameters: []
+    fileParameters: []
+    responses:
+      -
+        status: 200
+        content: |-
+          [
+            {
+              "id": 1,
+              "name": "Mathematics Form 5 Session A",
+              "subject": "Math",
+              "tutor": "Sir Danish",
+              "day": "Monday",
+              "time": "16:50 - 17:50"
+            },
+            {
+              "id": 2,
+              "name": "Biology Form 5 Session A",
+              "subject": "Biology",
+              "tutor": "Miss Hana",
+              "day": "Tuesday",
+              "time": "16:45 - 18:00"
+            }
+          ]
+        headers: []
+        description: ''
+        custom: []
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null
+    custom: []
